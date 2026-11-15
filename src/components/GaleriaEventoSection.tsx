@@ -198,23 +198,26 @@ const GaleriaEventoSection = () => {
           </span>
         </div>
 
-        {/* Call to action for the 2nd Edition */}
-        <div className="mt-12 sm:mt-16 bg-brand-gold/10 border-2 border-brand-gold/30 rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden backdrop-blur-sm">
+        {/* Sleek Minimalist Invitation to the 2nd Edition */}
+        <div className="mt-12 sm:mt-16 bg-white/[0.03] border border-brand-gold/30 rounded-3xl p-6 sm:p-8 text-center relative overflow-hidden backdrop-blur-md">
           <div className="max-w-2xl mx-auto relative z-10">
-            <h3 className="font-display text-2xl sm:text-3xl font-bold text-primary-foreground mb-2 sm:mb-3">
-              Não perca a 2ª Edição do Evento Criança Crespa!
+            <span className="inline-block text-[10px] sm:text-[11px] font-body font-bold text-brand-gold uppercase tracking-[0.2em] mb-2">
+              Próxima Edição Confirmada
+            </span>
+            <h3 className="font-display text-2xl sm:text-3xl font-bold text-primary-foreground mb-2">
+              Junte-se a nós na 2ª Edição • 28 de Novembro
             </h3>
-            <p className="font-body text-xs sm:text-sm sm:text-base text-brand-cream/80 mb-6 leading-relaxed">
-              Traga a sua criança para um dia inesquecível de aprendizagem prática, kit de produtos naturais, lanche e muita celebração em Sommershield (28 de Novembro às 10H).
+            <p className="font-body text-xs sm:text-sm text-brand-cream/80 mb-6 leading-relaxed">
+              Traga a sua criança para uma experiência única com kit de cuidados naturais, lanche e oficina prática na Sommershield (Edifício Kosmoz às 10H).
             </p>
             <a
               href={whatsappReserva}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 bg-brand-gold text-brand-black px-7 sm:px-10 py-3.5 sm:py-4 rounded-full font-body font-bold text-sm sm:text-base hover:brightness-110 shadow-2xl transition-all hover:scale-105"
+              className="inline-flex items-center gap-2.5 bg-gradient-to-r from-brand-gold via-[#e8c66a] to-brand-gold text-brand-black px-7 sm:px-9 py-3 sm:py-3.5 rounded-full font-body font-bold text-xs sm:text-sm shadow-xl hover:brightness-105 active:scale-95 transition-all"
             >
-              <WhatsAppIcon className="w-5 h-5" />
-              Garantir Vaga na 2ª Edição (844631159)
+              <WhatsAppIcon className="w-4 h-4" />
+              Garantir Vaga no WhatsApp (844631159)
             </a>
           </div>
         </div>
