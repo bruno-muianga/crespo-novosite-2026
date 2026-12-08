@@ -81,7 +81,7 @@ const GaleriaEventoSection = () => {
   }, [lightboxIndex]);
 
   const whatsappReserva =
-    "https://wa.me/258844631159?text=Olá!%20Vi%20as%20fotos%20da%201ª%20Edição%20e%20quero%20reservar%20vaga%20para%20a%202ª%20Edição%20do%20Evento%20Criança%20Crespa!";
+    "https://wa.me/258853710487?text=Olá!%20Vi%20as%20fotos%20do%20Evento%20Criança%20Crespa%20e%20gostaria%20de%20agendar%20atendimento%20no%20Crespo%20Cresce!";
 
   return (
     <section
@@ -198,17 +198,17 @@ const GaleriaEventoSection = () => {
           </span>
         </div>
 
-        {/* Sleek Minimalist Invitation to the 2nd Edition */}
+        {/* Sleek Minimalist Invitation for Kids & Future Workshops */}
         <div className="mt-12 sm:mt-16 bg-white/[0.03] border border-brand-gold/30 rounded-3xl p-6 sm:p-8 text-center relative overflow-hidden backdrop-blur-md">
           <div className="max-w-2xl mx-auto relative z-10">
             <span className="inline-block text-[10px] sm:text-[11px] font-body font-bold text-brand-gold uppercase tracking-[0.2em] mb-2">
-              Próxima Edição Confirmada
+              Comunidade & Cuidado Infantil
             </span>
             <h3 className="font-display text-2xl sm:text-3xl font-bold text-primary-foreground mb-2">
-              Junte-se a nós na 2ª Edição • 28 de Novembro
+              Cuidado Especializado para as Nossas Crianças
             </h3>
             <p className="font-body text-xs sm:text-sm text-brand-cream/80 mb-6 leading-relaxed">
-              Traga a sua criança para uma experiência única com kit de cuidados naturais, lanche e oficina prática na Sommershield (Edifício Kosmoz às 10H).
+              Além dos nossos encontros e oficinas educativas, oferecemos atendimento diário especializado para crianças em ambiente acolhedor, sem dor e com produtos 100% naturais.
             </p>
             <a
               href={whatsappReserva}
@@ -217,7 +217,7 @@ const GaleriaEventoSection = () => {
               className="inline-flex items-center gap-2.5 bg-gradient-to-r from-brand-gold via-[#e8c66a] to-brand-gold text-brand-black px-7 sm:px-9 py-3 sm:py-3.5 rounded-full font-body font-bold text-xs sm:text-sm shadow-xl hover:brightness-105 active:scale-95 transition-all"
             >
               <WhatsAppIcon className="w-4 h-4" />
-              Garantir Vaga no WhatsApp (844631159)
+              Agendar Atendimento Infantil (Matola: 853710487)
             </a>
           </div>
         </div>

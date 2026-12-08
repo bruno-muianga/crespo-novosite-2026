@@ -22,8 +22,8 @@ const Header = () => {
   }, []);
 
   const links = [
-    { label: "Eventos", shortLabel: "Eventos", href: "#evento" },
-    { label: "1ª Edição Evento Criança Crespa", shortLabel: "1ª Edição", href: "#galeria" },
+    { label: "Início", shortLabel: "Início", href: "#inicio" },
+    { label: "Eventos Passados", shortLabel: "Galeria", href: "#galeria" },
     { label: "Sobre o Salão", shortLabel: "Sobre o Salão", href: "#sobre-salao" },
     { label: "Casos reais", shortLabel: "Casos Reais", href: "#depoimentos" },
     { label: "Porquê Escolher Crespo Cresce", shortLabel: "Porquê Escolher", href: "#porque" },
