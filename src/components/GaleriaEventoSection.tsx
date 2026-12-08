@@ -88,27 +88,24 @@ const GaleriaEventoSection = () => {
       id="galeria"
       className="relative py-16 sm:py-24 md:py-28 overflow-hidden scroll-mt-16"
       style={{
-        background: "linear-gradient(180deg, hsl(var(--verde-escuro)) 0%, hsl(var(--preto-marca)) 100%)",
+        background: "linear-gradient(180deg, #dde7d5 0%, #f2f5ee 35%, #f7f9f5 100%)",
       }}
     >
-      {/* Decorative background glows */}
-      <div className="absolute top-1/4 -left-20 w-80 h-80 bg-brand-green/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/4 -right-20 w-80 h-80 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none" />
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 fade-in-section">
         {/* Header */}
         <div className="text-center mb-10 sm:mb-14">
-          <div className="inline-flex items-center gap-2 bg-brand-gold/15 border border-brand-gold/30 rounded-full px-4 sm:px-5 py-1.5 mb-3 sm:mb-4">
-            <Camera className="w-3.5 h-3.5 text-brand-gold" />
-            <span className="text-xs sm:text-sm font-body font-bold text-brand-gold tracking-widest uppercase">
-              1ª Edição • Galeria de Fotos
+          <div className="inline-flex items-center gap-2 bg-[#1c3a27]/8 border border-[#1c3a27]/15 rounded-full px-4 sm:px-5 py-1.5 mb-3 sm:mb-4">
+            <Camera className="w-3.5 h-3.5 text-[#1c3a27]" />
+            <span className="text-[11px] sm:text-xs font-body font-bold text-[#1c3a27] tracking-[0.2em] uppercase">
+              Memórias • Criança Crespa
             </span>
           </div>
 
-          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-primary-foreground mb-3 sm:mb-4">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#1c3a27] mb-3 sm:mb-4">
             Como Foi o Evento Passado
           </h2>
-          <p className="font-body text-sm sm:text-base text-brand-cream/80 max-w-2xl mx-auto leading-relaxed">
+          <div className="w-12 h-0.5 bg-[#1c3a27]/25 mx-auto mb-4" />
+          <p className="font-body text-sm sm:text-base text-[#1c3a27]/75 max-w-2xl mx-auto leading-relaxed">
             Momentos mágicos de conexão, aprendizagem prática, carinho e valorização da autoestima das nossas crianças. Deslize para ver os registos da 1ª edição!
           </p>
         </div>
@@ -129,7 +126,7 @@ const GaleriaEventoSection = () => {
                 >
                   <div
                     onClick={() => setLightboxIndex(index)}
-                    className="relative aspect-[4/5] sm:aspect-[3/4] rounded-2xl overflow-hidden border-2 border-brand-gold/30 bg-card/60 shadow-lg group/card hover:border-brand-gold hover:shadow-2xl transition-all duration-300 cursor-pointer"
+                    className="relative aspect-[4/5] sm:aspect-[3/4] rounded-2xl overflow-hidden border border-[#1c3a27]/10 bg-white shadow-[0_10px_30px_rgba(28,58,39,0.08)] group/card hover:border-[#1c3a27]/30 hover:shadow-xl transition-all duration-300 cursor-pointer"
                   >
                     <img
                       src={foto.src}
@@ -137,11 +134,11 @@ const GaleriaEventoSection = () => {
                       className="w-full h-full object-cover group-hover/card:scale-105 transition-transform duration-500"
                       loading="lazy"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover/card:opacity-100 transition-opacity duration-300 flex items-end justify-between p-4">
-                      <span className="text-[11px] sm:text-xs text-brand-cream/90 font-body font-medium truncate pr-2">
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#1c3a27]/85 via-transparent to-transparent opacity-0 group-hover/card:opacity-100 transition-opacity duration-300 flex items-end justify-between p-4">
+                      <span className="text-[11px] sm:text-xs text-white/95 font-body font-medium truncate pr-2">
                         {foto.alt}
                       </span>
-                      <span className="p-1.5 rounded-full bg-brand-gold/90 text-brand-black flex-shrink-0 shadow">
+                      <span className="p-1.5 rounded-full bg-white text-[#1c3a27] flex-shrink-0 shadow">
                         <ZoomIn className="w-3.5 h-3.5" />
                       </span>
                     </div>
@@ -155,23 +152,23 @@ const GaleriaEventoSection = () => {
           <button
             onClick={scrollPrev}
             aria-label="Foto anterior"
-            className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-brand-black/80 backdrop-blur-md border border-brand-gold/50 text-brand-gold hover:bg-brand-gold hover:text-brand-black flex items-center justify-center transition-all shadow-xl z-20 hover:scale-110 active:scale-95"
+            className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/90 backdrop-blur-md border border-[#1c3a27]/15 text-[#1c3a27] hover:bg-[#1c3a27] hover:text-white flex items-center justify-center transition-all shadow-lg z-20 hover:scale-105 active:scale-95"
           >
-            <ChevronLeft className="w-6 h-6" />
+            <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
           </button>
           <button
             onClick={scrollNext}
             aria-label="Próxima foto"
-            className="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-brand-black/80 backdrop-blur-md border border-brand-gold/50 text-brand-gold hover:bg-brand-gold hover:text-brand-black flex items-center justify-center transition-all shadow-xl z-20 hover:scale-110 active:scale-95"
+            className="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/90 backdrop-blur-md border border-[#1c3a27]/15 text-[#1c3a27] hover:bg-[#1c3a27] hover:text-white flex items-center justify-center transition-all shadow-lg z-20 hover:scale-105 active:scale-95"
           >
-            <ChevronRight className="w-6 h-6" />
+            <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
           </button>
         </div>
 
         {/* Carousel Status & Indicators */}
-        <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm font-body text-brand-cream/70">
+        <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm font-body text-[#1c3a27]/70">
           <div className="flex items-center gap-2">
-            <Sparkles className="w-4 h-4 text-brand-gold" />
+            <Sparkles className="w-4 h-4 text-[#8c6b1f]" />
             <span>
               Mostrando foto <strong>{selectedIndex + 1}</strong> de {fotos.length}
             </span>
@@ -186,35 +183,35 @@ const GaleriaEventoSection = () => {
                 aria-label={`Ir para foto ${i + 1}`}
                 className={`transition-all rounded-full ${
                   selectedIndex === i
-                    ? "w-7 h-2 bg-brand-gold"
-                    : "w-2 h-2 bg-primary-foreground/25 hover:bg-primary-foreground/50"
+                    ? "w-7 h-2 bg-[#1c3a27]"
+                    : "w-2 h-2 bg-[#1c3a27]/20 hover:bg-[#1c3a27]/45"
                 }`}
               />
             ))}
           </div>
 
-          <span className="text-xs text-brand-cream/50 hidden sm:inline">
+          <span className="text-xs text-[#1c3a27]/50 hidden sm:inline">
             Clique na foto para ampliar
           </span>
         </div>
 
         {/* Sleek Minimalist Invitation for Kids & Future Workshops */}
-        <div className="mt-12 sm:mt-16 bg-white/[0.03] border border-brand-gold/30 rounded-3xl p-6 sm:p-8 text-center relative overflow-hidden backdrop-blur-md">
+        <div className="mt-12 sm:mt-16 bg-white/85 border border-[#1c3a27]/10 rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden backdrop-blur-md shadow-[0_12px_40px_rgba(28,58,39,0.06)]">
           <div className="max-w-2xl mx-auto relative z-10">
-            <span className="inline-block text-[10px] sm:text-[11px] font-body font-bold text-brand-gold uppercase tracking-[0.2em] mb-2">
+            <span className="inline-block text-[10px] sm:text-[11px] font-body font-bold text-[#8c6b1f] uppercase tracking-[0.2em] mb-2">
               Comunidade & Cuidado Infantil
             </span>
-            <h3 className="font-display text-2xl sm:text-3xl font-bold text-primary-foreground mb-2">
+            <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#1c3a27] mb-2.5">
               Cuidado Especializado para as Nossas Crianças
             </h3>
-            <p className="font-body text-xs sm:text-sm text-brand-cream/80 mb-6 leading-relaxed">
+            <p className="font-body text-xs sm:text-sm text-[#1c3a27]/75 mb-6 leading-relaxed">
               Além dos nossos encontros e oficinas educativas, oferecemos atendimento diário especializado para crianças em ambiente acolhedor, sem dor e com produtos 100% naturais.
             </p>
             <a
               href={whatsappReserva}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 bg-gradient-to-r from-brand-gold via-[#e8c66a] to-brand-gold text-brand-black px-7 sm:px-9 py-3 sm:py-3.5 rounded-full font-body font-bold text-xs sm:text-sm shadow-xl hover:brightness-105 active:scale-95 transition-all"
+              className="inline-flex items-center gap-2.5 bg-[#1c3a27] hover:bg-[#142b1c] text-white px-7 sm:px-9 py-3.5 rounded-full font-body font-semibold text-xs sm:text-sm shadow-lg active:scale-95 transition-all"
             >
               <WhatsAppIcon className="w-4 h-4" />
               Agendar Atendimento Infantil (Matola: 853710487)
