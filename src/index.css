@@ -4,45 +4,45 @@
 
 @layer base {
   :root {
-    --background: 40 33% 97%;
-    --foreground: 0 0% 10%;
+    --background: 100 25% 97%;
+    --foreground: 140 36% 17%;
 
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 10%;
+    --card-foreground: 140 36% 17%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 10%;
+    --popover-foreground: 140 36% 17%;
 
-    --primary: 100 67% 33%;
+    --primary: 140 36% 17%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 100 40% 18%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 100 26% 91%;
+    --secondary-foreground: 140 36% 17%;
 
-    --muted: 40 20% 92%;
-    --muted-foreground: 0 0% 40%;
+    --muted: 100 20% 93%;
+    --muted-foreground: 140 14% 40%;
 
-    --accent: 24 76% 44%;
+    --accent: 42 64% 34%;
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84% 60%;
+    --destructive: 0 65% 48%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 40 15% 85%;
-    --input: 40 15% 85%;
-    --ring: 100 67% 33%;
+    --border: 140 16% 85%;
+    --input: 140 16% 85%;
+    --ring: 140 36% 17%;
 
     --radius: 0.75rem;
 
     /* Brand colors */
-    --verde-principal: 100 67% 33%;
-    --verde-escuro: 100 67% 18%;
-    --verde-claro: 100 48% 47%;
-    --preto-marca: 0 0% 10%;
-    --terracota: 24 76% 44%;
-    --rosa-promocao: 325 82% 52%;
-    --bege-creme: 40 33% 97%;
-    --dourado: 42 52% 52%;
+    --verde-principal: 140 36% 17%;
+    --verde-escuro: 140 36% 12%;
+    --verde-claro: 103 24% 85%;
+    --preto-marca: 140 18% 10%;
+    --terracota: 18 38% 42%;
+    --rosa-promocao: 350 28% 55%;
+    --bege-creme: 100 25% 97%;
+    --dourado: 42 64% 34%;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -85,6 +85,7 @@
     @apply bg-background text-foreground;
     font-family: 'DM Sans', sans-serif;
     scroll-behavior: smooth;
+    background-color: #f2f5ee;
   }
   h1, h2, h3, h4 {
     font-family: 'Cormorant Garamond', serif;
